@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="A calm, private digital workspace for teaching and everyday organisation.">
+  <title>Maa's Digital Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" data-nav="home" aria-label="Maa's Digital Desk home">
+        <span class="brand-mark">মা</span>
+        <span><strong>Maa's Digital Desk</strong><small data-i18n="privateWorkspace">Your personal workspace</small></span>
+      </a>
+      <nav class="nav-list">
+        <button class="nav-link active" data-nav="home"><span class="nav-icon">⌂</span><span data-i18n="navHome">Home</span></button>
+        <p class="nav-caption" data-i18n="navWork">YOUR WORKSPACE</p>
+        <button class="nav-link" data-nav="voice"><span class="nav-icon">◖</span><span data-i18n="navVoice">Voice writing</span></button>
+        <button class="nav-link" data-nav="notebook"><span class="nav-icon">▤</span><span data-i18n="navNotebook">NotebookLM guide</span></button>
+        <button class="nav-link" data-nav="documents"><span class="nav-icon">▧</span><span data-i18n="navDocuments">Documents</span></button>
+        <button class="nav-link" data-nav="shopping"><span class="nav-icon">✓</span><span data-i18n="navShopping">Monthly shopping</span></button>
+        <button class="nav-link" data-nav="resources"><span class="nav-icon">▣</span><span data-i18n="navResources">Teaching resources</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="privacy-mini"><span class="privacy-dot"></span><span data-i18n="privateNote">Your information stays on this device</span></div>
+        <button class="nav-link" data-nav="backup"><span class="nav-icon">⇧</span><span data-i18n="navBackup">Backup & privacy</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-brand" data-nav="home"><span class="brand-mark">মা</span><strong>Maa's Digital Desk</strong></button>
+        <div class="topbar-right">
+          <span class="today-label" id="topDate"></span>
+          <button class="language-toggle" id="languageToggle" aria-label="Switch language">বাংলা</button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="view active" id="view-home">
+          <div class="welcome-panel">
+            <div>
+              <p class="eyebrow" data-i18n="welcomeEyebrow">A LITTLE SPACE FOR YOUR DAY</p>
+              <h1 data-i18n="welcomeTitle">Good day, Maa <span>✦</span></h1>
+              <p class="welcome-copy" data-i18n="welcomeCopy">Your teaching notes, useful tools and everyday lists — all in one calm place.</p>
+              <p class="welcome-date" id="welcomeDate"></p>
+            </div>
+            <div class="welcome-art" aria-hidden="true"><div class="sun"></div><div class="book book-one"></div><div class="book book-two"></div><div class="plant">✿</div></div>
+          </div>
+
+          <div class="section-heading"><div><p class="eyebrow" data-i18n="quickAccess">READY WHEN YOU ARE</p><h2 data-i18n="quickTitle">What would you like to do?</h2></div></div>
+          <div class="quick-grid">
+            <button class="quick-card" data-nav="voice"><span class="quick-icon peach">◖</span><span><strong data-i18n="quickVoice">Write with your voice</strong><small data-i18n="quickVoiceSub">Speak instead of typing</small></span><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-nav="notebook"><span class="quick-icon lilac">▤</span><span><strong data-i18n="quickNotebook">Study with NotebookLM</strong><small data-i18n="quickNotebookSub">Ask questions about your books</small></span><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-nav="documents"><span class="quick-icon blue">▧</span><span><strong data-i18n="quickDocs">Prepare a document</strong><small data-i18n="quickDocsSub">Notices, reports and lesson plans</small></span><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-nav="shopping"><span class="quick-icon green">✓</span><span><strong data-i18n="quickShop">Monthly shopping list</strong><small data-i18n="quickShopSub">Keep track of what you need</small></span><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-nav="resources"><span class="quick-icon yellow">▣</span><span><strong data-i18n="quickResources">Teaching resources</strong><small data-i18n="quickResourcesSub">Keep useful links together</small></span><span class="card-arrow">↗</span></button>
+          </div>
+          <div class="home-bottom-grid">
+            <div class="soft-card home-tip"><span class="tip-icon">✧</span><div><strong data-i18n="tipTitle">A small helpful tip</strong><p data-i18n="tipCopy">You can switch between Bengali and English at any time using the button at the top.</p></div></div>
+            <div class="soft-card privacy-card"><span class="privacy-lock">⌑</span><div><strong data-i18n="privacyTitle">Your desk is private</strong><p data-i18n="privacyCopy">Your saved notes and lists stay in this browser. They do not automatically move to another phone.</p></div></div>
+          </div>
+        </section>
+
+        <section class="view" id="view-voice">
+          <div class="page-heading"><p class="eyebrow" data-i18n="voiceEyebrow">SPEAK. REVIEW. SHARE.</p><h1 data-i18n="voiceTitle">Voice writing</h1><p data-i18n="voiceIntro">Say what you want to write. Your words will appear in the writing area when you use a dictation tool.</p></div>
+          <div class="workspace-card">
+            <div class="editor-toolbar"><div><strong data-i18n="draftArea">Your writing area</strong><small data-i18n="draftHint">You can type here too, or place the cursor and dictate.</small></div><span class="soft-pill" data-i18n="bengaliEnglish">Bengali + English</span></div>
+            <textarea id="voiceText" class="large-editor" data-placeholder="voicePlaceholder" placeholder="Start writing or place your cursor here and speak…"></textarea>
+            <div class="editor-actions"><button class="btn btn-primary" id="voiceCopy">▢ <span data-i18n="copyText">Copy text</span></button><button class="btn btn-secondary" id="voiceSave">↓ <span data-i18n="saveDraft">Save draft</span></button><button class="btn btn-ghost" id="voiceClear"><span data-i18n="clear">Clear</span></button></div>
+          </div>
+          <div class="two-column">
+            <div class="info-card"><span class="info-icon peach">◖</span><h3 data-i18n="wisprTitle">Use Wispr Flow</h3><p data-i18n="wisprCopy">Wispr Flow is a separate voice-dictation app. Install and set it up first, then open this page and dictate into the text area wherever your device supports it.</p><a class="text-link" href="https://wisprflow.ai/" target="_blank" rel="noopener noreferrer" data-i18n="openWispr">Visit official Wispr Flow ↗</a><p class="tiny-note" data-i18n="externalNote">This website does not connect to or control Wispr Flow.</p></div>
+            <div class="info-card"><span class="info-icon lilac">বাংলা</span><h3 data-i18n="voiceHowTitle">A simple way to begin</h3><ol class="step-list"><li data-i18n="voiceStep1">Open your voice-dictation app.</li><li data-i18n="voiceStep2">Choose Bengali or English in that app.</li><li data-i18n="voiceStep3">Come back here, tap inside the writing area and dictate.</li><li data-i18n="voiceStep4">Read through the text and correct names or spellings.</li></ol></div>
+          </div>
+        </section>
+
+        <section class="view" id="view-notebook">
+          <div class="page-heading"><p class="eyebrow" data-i18n="notebookEyebrow">A STUDY COMPANION</p><h1>NotebookLM</h1><p data-i18n="notebookIntro">Turn textbooks, syllabus documents and notes into a helpful study companion.</p></div>
+          <div class="notebook-hero"><div><span class="soft-pill">Google NotebookLM</span><h2 data-i18n="notebookHeroTitle">Your books can answer questions, too.</h2><p data-i18n="notebookHeroCopy">Add your own study material, then ask for summaries, explanations, revision notes and practice questions based on those sources.</p><a class="btn btn-primary" href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="openNotebook">Open NotebookLM</span> ↗</a></div><div class="notebook-illustration" aria-hidden="true"><div class="paper paper-back"></div><div class="paper paper-front"><i></i><i></i><i></i><b>নোট</b></div><span>✦</span></div></div>
+          <div class="section-heading"><div><p class="eyebrow" data-i18n="gettingStarted">GETTING STARTED</p><h2 data-i18n="notebookStepsTitle">Your first notebook</h2></div></div>
+          <div class="steps-grid">
+            <div class="step-card"><span>01</span><h3 data-i18n="nbStep1Title">Create a notebook</h3><p data-i18n="nbStep1Copy">Open NotebookLM with your Google account and choose to create a new notebook.</p></div>
+            <div class="step-card"><span>02</span><h3 data-i18n="nbStep2Title">Add your materials</h3><p data-i18n="nbStep2Copy">Upload textbook chapters, syllabus PDFs, class notes or other documents using the Sources option.</p></div>
+            <div class="step-card"><span>03</span><h3 data-i18n="nbStep3Title">Ask a question</h3><p data-i18n="nbStep3Copy">Ask for a chapter summary, a revision sheet, a quiz or questions for a class test.</p></div>
+          </div>
+          <div class="info-card caution-card"><strong data-i18n="accuracyTitle">A useful reminder</strong><p data-i18n="accuracyCopy">NotebookLM uses the sources you provide, but AI can still make mistakes. Please check facts, answers and question difficulty against the textbook and current school syllabus before sharing with students.</p></div>
+          <div class="section-heading"><div><p class="eyebrow" data-i18n="PROMPT IDEAS">PROMPT IDEAS</p><h2 data-i18n="teacherPrompts">Try these teacher prompts</h2></div></div>
+          <div class="prompt-list" id="notebookPrompts"></div>
+        </section>
+
+        <section class="view" id="view-documents">
+          <div class="page-heading"><p class="eyebrow" data-i18n="documentsEyebrow">WRITE AND ORGANISE</p><h1 data-i18n="documentsTitle">Document workspace</h1><p data-i18n="documentsIntro">Prepare school documents, save drafts on this device and download a copy whenever you need one.</p></div>
+          <div class="workspace-card">
+            <div class="form-row document-title-row"><label class="field-label" for="documentTitle" data-i18n="documentTitleLabel">Document title</label><input id="documentTitle" class="text-input" data-placeholder="documentTitlePlaceholder" placeholder="e.g. Parent meeting notice"></div>
+            <div class="template-row"><label class="field-label" for="templateSelect" data-i18n="startWithTemplate">Start with a template</label><select id="templateSelect" class="text-input"><option value="" data-i18n="chooseTemplate">Choose a template…</option><option value="email" data-i18n="templateEmail">Formal school email</option><option value="notice" data-i18n="templateNotice">Notice</option><option value="report" data-i18n="templateReport">Meeting report</option><option value="lesson" data-i18n="templateLesson">Lesson plan</option><option value="feedback" data-i18n="templateFeedback">Student feedback</option><option value="letter" data-i18n="templateLetter">Administrative letter</option></select></div>
+            <label class="field-label" for="documentText" data-i18n="documentBodyLabel">Your document</label>
+            <textarea id="documentText" class="large-editor document-editor" data-placeholder="documentPlaceholder" placeholder="Write your document here…"></textarea>
+            <div class="editor-actions"><button class="btn btn-primary" id="saveDocument" data-i18n="saveDocument">Save document</button><button class="btn btn-secondary" id="copyDocument" data-i18n="copyText">Copy text</button><button class="btn btn-secondary" id="downloadDocument" data-i18n="downloadTxt">Download .txt</button><button class="btn btn-ghost" id="newDocument" data-i18n="newDocument">New</button></div>
+          </div>
+          <div class="section-heading"><div><p class="eyebrow" data-i18n="savedLocally">SAVED ON THIS DEVICE</p><h2 data-i18n="savedDocuments">Saved documents</h2></div></div>
+          <div id="savedDocuments" class="saved-list"></div>
+          <div class="info-card prompt-help"><strong data-i18n="aiPromptTitle">Want help drafting with an AI assistant?</strong><p data-i18n="aiPromptCopy">Copy a prompt below and paste it into Gemini or another AI assistant. Add your own details and check the result before using it. This website does not generate AI text internally.</p><div id="documentPrompts" class="prompt-list compact"></div></div>
+        </section>
+
+        <section class="view" id="view-shopping">
+          <div class="page-heading"><p class="eyebrow" data-i18n="shoppingEyebrow">A LITTLE LESS TO REMEMBER</p><h1 data-i18n="shoppingTitle">Monthly shopping</h1><p data-i18n="shoppingIntro">A simple list for the things your home needs this month.</p></div>
+          <div class="shopping-top">
+            <div class="month-picker-card"><label for="shoppingMonth" class="field-label" data-i18n="listFor">Shopping list for</label><input type="month" id="shoppingMonth" class="text-input month-input"></div>
+            <div class="shopping-stats"><div><strong id="remainingCount">0</strong><span data-i18n="remaining">Remaining</span></div><div><strong id="purchasedCount">0</strong><span data-i18n="purchased">Purchased</span></div></div>
+          </div>
+          <div class="workspace-card add-item-card">
+            <h2 data-i18n="addShoppingItem">Add something to the list</h2>
+            <form id="shoppingForm" class="shopping-form">
+              <div class="form-row"><label class="field-label" for="shoppingItem" data-i18n="itemName">Item name</label><input id="shoppingItem" class="text-input" required maxlength="80" data-placeholder="itemPlaceholder" placeholder="e.g. Rice / চাল"></div>
+              <div class="form-row quantity-row"><label class="field-label" for="shoppingQuantity" data-i18n="quantity">Quantity</label><input id="shoppingQuantity" class="text-input" maxlength="40" data-placeholder="quantityPlaceholder" placeholder="e.g. 5 kg"></div>
+              <div class="form-row category-row"><label class="field-label" for="shoppingCategory" data-i18n="category">Category</label><select id="shoppingCategory" class="text-input"><option value="groceries" data-i18n="catGroceries">Groceries</option><option value="vegetables" data-i18n="catVegetables">Vegetables</option><option value="household" data-i18n="catHousehold">Household supplies</option><option value="toiletries" data-i18n="catToiletries">Toiletries</option><option value="other" data-i18n="catOther">Other</option></select></div>
+              <button class="btn btn-primary add-item-button" type="submit">＋ <span data-i18n="addItem">Add item</span></button>
+            </form>
+          </div>
+          <div class="shopping-toolbar"><div class="filter-tabs" role="group" aria-label="Filter shopping list"><button class="filter-tab active" data-filter="all" data-i18n="allItems">All items</button><button class="filter-tab" data-filter="remaining" data-i18n="remaining">Remaining</button><button class="filter-tab" data-filter="purchased" data-i18n="purchased">Purchased</button></div><div class="list-actions"><button class="btn btn-secondary btn-small" id="reuseShopping" data-i18n="reusePrevious">↶ Reuse previous month</button><button class="btn btn-ghost btn-small" id="newShopping" data-i18n="freshList">＋ Fresh list</button></div></div>
+          <div id="shoppingList" class="shopping-list"></div>
+          <div class="shopping-footer"><button class="btn btn-secondary" id="copyShopping" data-i18n="copyWhatsApp">Copy for WhatsApp</button><button class="btn btn-secondary" id="printShopping" data-i18n="printList">Print list</button></div>
+        </section>
+
+        <section class="view" id="view-resources">
+          <div class="page-heading"><p class="eyebrow" data-i18n="resourcesEyebrow">YOUR TEACHING LIBRARY</p><h1 data-i18n="resourcesTitle">Teaching resources</h1><p data-i18n="resourcesIntro">Keep useful PDFs, websites and classroom material together so they are easy to find later.</p></div>
+          <div class="workspace-card">
+            <h2 data-i18n="addResource">Add a teaching resource</h2>
+            <form id="resourceForm" class="resource-form">
+              <div class="form-row"><label class="field-label" for="resourceTitle" data-i18n="resourceName">Resource title</label><input id="resourceTitle" class="text-input" required maxlength="100" data-placeholder="resourceTitlePlaceholder" placeholder="e.g. Class 7 Science chapter notes"></div>
+              <div class="resource-fields"><div class="form-row"><label class="field-label" for="resourceSubject" data-i18n="subject">Subject</label><input id="resourceSubject" class="text-input" maxlength="60" data-placeholder="subjectPlaceholder" placeholder="e.g. Science"></div><div class="form-row"><label class="field-label" for="resourceClass" data-i18n="classLabel">Class</label><input id="resourceClass" class="text-input" maxlength="30" data-placeholder="classPlaceholder" placeholder="e.g. Class 7"></div></div>
+              <div class="form-row"><label class="field-label" for="resourceDescription" data-i18n="shortDescription">Short description</label><textarea id="resourceDescription" class="text-input small-textarea" rows="2" maxlength="300" data-placeholder="descriptionPlaceholder" placeholder="What is this resource useful for?"></textarea></div>
+              <div class="form-row"><label class="field-label" for="resourceUrl" data-i18n="resourceLink">PDF or website link (optional)</label><input id="resourceUrl" type="url" class="text-input" placeholder="https://…"></div>
+              <button class="btn btn-primary" type="submit" data-i18n="saveResource">Save resource</button>
+            </form>
+          </div>
+          <div class="resource-search-row"><h2 data-i18n="yourResources">Your resources</h2><input id="resourceSearch" class="text-input search-input" type="search" data-placeholder="searchResources" placeholder="Search by title, subject or class…"></div>
+          <div id="resourceList" class="resource-grid"></div>
+        </section>
+
+        <section class="view" id="view-backup">
+          <div class="page-heading"><p class="eyebrow" data-i18n="backupEyebrow">KEEP A SAFE COPY</p><h1 data-i18n="backupTitle">Backup & privacy</h1><p data-i18n="backupIntro">Your workspace belongs to you. Keep a backup so your saved information is safe if you change phones or browsers.</p></div>
+          <div class="privacy-banner"><span>⌑</span><div><strong data-i18n="localOnlyTitle">Stored only in this browser</strong><p data-i18n="localOnlyCopy">Your lists, drafts and resources are saved in LocalStorage on this device. Nothing is sent to a server by this website. They will not automatically sync to another device.</p></div></div>
+          <div class="backup-grid">
+            <div class="workspace-card"><span class="backup-icon">↓</span><h2 data-i18n="exportTitle">Export a backup</h2><p data-i18n="exportCopy">Download a JSON file containing your saved shopping lists, documents and teaching resources.</p><button class="btn btn-primary" id="exportBackup" data-i18n="downloadBackup">Download backup</button></div>
+            <div class="workspace-card"><span class="backup-icon">↑</span><h2 data-i18n="importTitle">Restore a backup</h2><p data-i18n="importCopy">Choose a backup file from this app. Restoring replaces the data currently saved in this browser.</p><label class="btn btn-secondary file-button" for="importBackup" data-i18n="chooseBackup">Choose backup file</label><input type="file" id="importBackup" accept=".json,application/json" hidden></div>
+          </div>
+          <div class="info-card"><strong data-i18n="privacyChecklistTitle">A few things to remember</strong><ul class="privacy-list"><li data-i18n="privacy1">Use the same browser and device to see your saved information.</li><li data-i18n="privacy2">Clearing browser data may remove this workspace's saved information.</li><li data-i18n="privacy3">Export a backup regularly and keep it somewhere safe.</li><li data-i18n="privacy4">External services such as NotebookLM and Wispr Flow have their own privacy policies.</li></ul></div>
+          <div class="danger-zone"><div><strong data-i18n="clearAllTitle">Clear all saved information</strong><p data-i18n="clearAllCopy">This permanently clears this app's data from this browser. Export a backup first if you may need it.</p></div><button class="btn btn-danger" id="clearAll" data-i18n="clearAllButton">Clear all data</button></div>
+        </section>
+      </div>
+      <nav class="mobile-nav" aria-label="Quick navigation">
+        <button class="mobile-nav-link active" data-nav="home"><span>⌂</span><small data-i18n="navHome">Home</small></button>
+        <button class="mobile-nav-link" data-nav="voice"><span>◖</span><small data-i18n="navVoice">Voice</small></button>
+        <button class="mobile-nav-link" data-nav="notebook"><span>▤</span><small>Notebook</small></button>
+        <button class="mobile-nav-link" data-nav="documents"><span>▧</span><small data-i18n="navDocuments">Documents</small></button>
+        <button class="mobile-nav-link" data-nav="shopping"><span>✓</span><small data-i18n="navShopping">Shopping</small></button>
+        <button class="mobile-nav-link" data-nav="resources"><span>▣</span><small data-i18n="navResources">Resources</small></button>
+        <button class="mobile-nav-link" data-nav="backup"><span>⇧</span><small data-i18n="navBackup">Backup</small></button>
+      </nav>
+      <footer class="app-footer"><span>Made with care <span class="footer-heart">♥</span></span><span data-i18n="footerPrivacy">Private by design · Saved on this device</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirmDialog" class="confirm-dialog"><div class="dialog-content"><span class="dialog-mark">?</span><h2 id="dialogTitle">Are you sure?</h2><p id="dialogMessage"></p><div class="dialog-actions"><button class="btn btn-ghost" id="dialogCancel">Cancel</button><button class="btn btn-danger" id="dialogConfirm">Continue</button></div></div></dialog>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
